@@ -1,0 +1,19 @@
+package mr260;
+
+public class json {
+	public static void main(String [] args) throes Exception
+	{
+		JSONParster j = new JSONParster();
+		FileReader f = new FileReader(""):
+			Object o = j.parse(f);
+		JSONObject details = (JSONObject) o;
+		String username = (String) details.get("username");
+		String password = (String) details.get("password");
+		Long age = (Long) details.get("age");
+		System.out.println("name:" + usewrname);
+		System.out.println("password: "+ password);
+		System.out.println("age:" + age);
+		
+		}
+
+}
